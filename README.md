@@ -114,4 +114,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0584-find-customer-referee](https://github.com/shagunpal-24/LeetCode-Solutions/tree/main/0584-find-customer-referee/) | Easy |
 | [1148-article-views-i](https://github.com/shagunpal-24/LeetCode-Solutions/tree/main/1148-article-views-i/) | Easy |
+| [1683-invalid-tweets](https://github.com/shagunpal-24/LeetCode-Solutions/tree/main/1683-invalid-tweets/) | Easy |
 <!---LeetCode Topics End-->
