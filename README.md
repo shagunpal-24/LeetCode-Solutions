@@ -134,5 +134,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1633-percentage-of-users-attended-a-contest](https://github.com/shagunpal-24/LeetCode-Solutions/tree/main/1633-percentage-of-users-attended-a-contest/) | Easy |
 | [1661-average-time-of-process-per-machine](https://github.com/shagunpal-24/LeetCode-Solutions/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 | [1683-invalid-tweets](https://github.com/shagunpal-24/LeetCode-Solutions/tree/main/1683-invalid-tweets/) | Easy |
+| [1729-find-followers-count](https://github.com/shagunpal-24/LeetCode-Solutions/tree/main/1729-find-followers-count/) | Easy |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/shagunpal-24/LeetCode-Solutions/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
 <!---LeetCode Topics End-->
